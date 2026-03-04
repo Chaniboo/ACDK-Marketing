@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> ACDK Marketing | Copywriter</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f0f0f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    padding: 80px 0;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 0;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #bdbdbd;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #cccccc;
+}
+
+.services {
+    text-align: center;
+}
+
+.service-box {
+    margin: 30px 0;
+}
+
+.about {
+    background: #1a1a1a;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+    color: #888;
+}
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+    <div class="container">
+        <h1>I Help Brands Turn Words Into Sales</h1>
+        <p>Conversion-focused copywriting that grabs attention, builds trust, and drives revenue.</p>
+        <a href="mailto:youremail@email.com" class="btn">Work With Me</a>
+    </div>
+</section>
+
+<section class="services">
+    <div class="container">
+        <h2>What I Do</h2>
+
+        <div class="service-box">
+            <h3>Website Copy</h3>
+            <p>Clear, persuasive messaging that turns visitors into customers.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Email Marketing</h3>
+            <p>Strategic email sequences that nurture leads and increase sales.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Sales Pages</h3>
+            <p>High-converting long-form copy designed to drive action.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <p>
+            Hi, I’m ACDK Marketing a copywriter who blends psychology and strategy
+            to craft messaging that connects and converts. If your content isn’t
+            performing, it’s not your product — it’s the positioning.
+        </p>
+    </div>
+</section>
+
+<section class="contact">
+    <div class="container">
+        <h2>Let’s Work Together</h2>
+        <p>Ready to increase conversions? Let’s build messaging that sells.</p>
+        <a href="mailto:youremail@email.com" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 ACDK Marketing | Copywriter
+</footer>
+
+</body>
+</html>
